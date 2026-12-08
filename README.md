@@ -32,7 +32,7 @@ AutoGen est le cadre de Microsoft pour créer des applications d'IA multi-agents
 
 Nota de referencia del fork: este repositorio es un fork de [microsoft/autogen](https://github.com/microsoft/autogen), forkeado el 15 de noviembre de 2026. Las adiciones de OVIA se limitan a este encabezado de README y a los metadatos About; el código no cambia desde el punto de fork. El crédito corresponde a los autores originales. Licencias conservadas: MIT para el código y Creative Commons Attribution 4.0 International (CC-BY-4.0) para la documentación.
 
-OVIA es un estudio y un laboratorio que diseña, construye y opera tecnología para cualquiera, en cualquier dominio: tecnología que responde, aprende, crea, sumerge, protege y perdura, todo gestionado de principio a fin.
+OVIA es un estudio y un laboratorio que diseña, construye y opera tecnología para cualquiera, en cualquier dominio: sistemas que responden, aprenden, crean, sumergen, aseguran y perduran, todo gestionado de principio a fin.
 
 AutoGen es el marco de Microsoft para crear aplicaciones de IA multiagente que actúan de forma autónoma o junto a personas: AgentChat para aplicaciones conversacionales multiagente, AutoGen Studio para construcción sin código, el sistema de agentes Magentic-One y extensiones para clientes de modelos y herramientas, en Python y en .NET. El proyecto original está archivado y Microsoft ya no lo mantiene; su sucesor listo para empresas es Microsoft Agent Framework. Este fork conserva la instantánea de AutoGen en la colección como referencia de diseño para conversaciones multiagente, con el contenido original sin cambios a continuación.
 
