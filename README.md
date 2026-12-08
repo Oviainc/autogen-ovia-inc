@@ -8,7 +8,7 @@
 
 ## OVIA Inc Studio Lab
 
-OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: technology that answers, learns, creates, immerses, protects and lasts, all of it managed end to end.
+OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: systems that answer, learn, create, immerse, secure and last, all of it managed end to end.
 
 AutoGen is Microsoft's framework for creating multi-agent AI applications that can act autonomously or work alongside humans. It provides AgentChat for conversational multi-agent applications, AutoGen Studio for no-code building, the Magentic-One agent system, and extensions for model clients and tools, in Python and in .NET.
 
@@ -24,7 +24,7 @@ The upstream repository now carries Microsoft's own archive notice: no bug fixes
 
 Note de référence du fork : ce dépôt est un fork de [microsoft/autogen](https://github.com/microsoft/autogen), forké le 15 novembre 2026. Les ajouts OVIA se limitent à cet en-tête de README et aux métadonnées About ; le code est inchangé depuis le point de fork. Le crédit revient aux auteurs en amont. Licences conservées : MIT pour le code et Creative Commons Attribution 4.0 International (CC-BY-4.0) pour la documentation.
 
-OVIA est un studio et un laboratoire qui conçoit, construit et exploite des technologies pour tous, dans tous les domaines : des technologies qui répondent, apprennent, créent, immergent, protègent et durent, le tout géré de bout en bout.
+OVIA est un studio et un laboratoire qui conçoit, construit et exploite des technologies pour tous, dans tous les domaines : des systèmes qui répondent, apprennent, créent, immergent, sécurisent et durent, le tout géré de bout en bout.
 
 AutoGen est le cadre de Microsoft pour créer des applications d'IA multi-agents qui agissent de façon autonome ou aux côtés des humains : AgentChat pour les applications conversationnelles multi-agents, AutoGen Studio pour la construction sans code, le système d'agents Magentic-One et des extensions pour les clients de modèles et les outils, en Python et en .NET. Le projet en amont est archivé et n'est plus maintenu par Microsoft ; son successeur prêt pour l'entreprise est Microsoft Agent Framework. Ce fork conserve l'instantané AutoGen dans la collection comme référence de conception pour les conversations multi-agents, avec le contenu en amont inchangé ci-dessous.
 
